@@ -168,12 +168,30 @@ header { position: sticky; top: 0; z-index: 10; padding: .1rem 1rem; background:
   static get observedAttributes() {
     return ['lang', 'value', 'placeholder', 'tab'];
   }
+
+.mccommand-command { color: #4078f2; font-weight: 600; }
+.mccommand-subcommand { color: #a626a4; font-weight: 600; }
+.mccommand-keyword { color: #c18401; }
+.mccommand-selector { color: #0184bc; }
+.mccommand-coordinate { color: #986801; }
+.mccommand-number { color: #986801; }
+.mccommand-string { color: #50a14f; }
+.mccommand-nbt { color: #50a14f; }
+.mccommand-argument { color: var(--one-ident); }
+.mccommand-identifier { color: var(--one-string); }
+.mccommand-comment { color: var(--one-comment); font-style: italic; }
+.mccommand-operator { color: var(--one-punc); }
+.mccommand-punctuator { color: var(--one-punc); }
+.mccommand-whitespace, .mccommand-newline { color: var(--one-fg); }
+.mccommand-error { color: var(--one-error-fg); background: var(--one-error-bg); }
+
   static langMap = [
     { regex: /^(javascript|js|node|nodejs|jsx|tsx)$/i, value: 'js' },
     { regex: /^(javascriptobjectnotation|)$/i, value: 'json' },
     { regex: /^(markdown|md|kramdown|markdown-it)$/i, value: 'markdown' },
     { regex: /^(python|py)$/i, value: 'python' },
-    { regex: /^(lua|luau)$/i, value: 'lua' }
+    { regex: /^(lua|luau)$/i, value: 'lua' },
+    { regex: /^(mc|minecraft|minecraftcommand|minecraftcommands)$/i, value: 'mccommand' }
   ];
 
   get value() {
