@@ -163,16 +163,16 @@ header { position: sticky; top: 0; z-index: 10; padding: .1rem 1rem; background:
 .lua-templatechunk { color: var(--one-template); }
 .lua-templateexprstart { color: var(--one-template-expr); }
 .lua-templateexprend { color: var(--one-template-expr); }
-.mccommand-command { color: #4078f2; font-weight: 600; }
-.mccommand-subcommand { color: #a626a4; font-weight: 600; }
-.mccommand-keyword { color: #c18401; }
-.mccommand-selector { color: #0184bc; }
-.mccommand-coordinate { color: #986801; }
-.mccommand-number { color: #986801; }
-.mccommand-string { color: #50a14f; }
-.mccommand-nbt { color: #50a14f; }
+.mccommand-command { color: var(--one-keyword); }
+.mccommand-subcommand { color: var(--one-keyword); }
+.mccommand-keyword { color: var(--one-keyword); }
+.mccommand-selector { color: var(--one-ident); }
+.mccommand-coordinate { color: var(--one-number); }
+.mccommand-number { color: var(--one-number); }
+.mccommand-string { color: var(--one-string); }
+.mccommand-nbt { color: var(--one-ident); }
 .mccommand-argument { color: var(--one-ident); }
-.mccommand-identifier { color: var(--one-string); }
+.mccommand-identifier { color: var(--one-ident); }
 .mccommand-comment { color: var(--one-comment); font-style: italic; }
 .mccommand-operator { color: var(--one-punc); }
 .mccommand-punctuator { color: var(--one-punc); }
