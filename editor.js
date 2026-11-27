@@ -163,12 +163,6 @@ header { position: sticky; top: 0; z-index: 10; padding: .1rem 1rem; background:
 .lua-templatechunk { color: var(--one-template); }
 .lua-templateexprstart { color: var(--one-template-expr); }
 .lua-templateexprend { color: var(--one-template-expr); }
-  `;
-
-  static get observedAttributes() {
-    return ['lang', 'value', 'placeholder', 'tab'];
-  }
-
 .mccommand-command { color: #4078f2; font-weight: 600; }
 .mccommand-subcommand { color: #a626a4; font-weight: 600; }
 .mccommand-keyword { color: #c18401; }
@@ -184,6 +178,12 @@ header { position: sticky; top: 0; z-index: 10; padding: .1rem 1rem; background:
 .mccommand-punctuator { color: var(--one-punc); }
 .mccommand-whitespace, .mccommand-newline { color: var(--one-fg); }
 .mccommand-error { color: var(--one-error-fg); background: var(--one-error-bg); }
+
+  `;
+
+  static get observedAttributes() {
+    return ['lang', 'value', 'placeholder', 'tab'];
+  }
 
   static langMap = [
     { regex: /^(javascript|js|node|nodejs|jsx|tsx)$/i, value: 'js' },
