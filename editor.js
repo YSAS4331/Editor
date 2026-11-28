@@ -167,6 +167,12 @@ header { position: sticky; top: 0; z-index: 10; padding: .1rem 1rem; background:
 .mccommand-subcommand { color: var(--one-keyword); }
 .mccommand-keyword { color: var(--one-keyword); }
 .mccommand-selector { color: var(--one-ident); }
+.mccommand-selector-key { color: var(--one-keyword); }
+.mccommand-selector-value { color: var(--one-ident); }
+.mccommand-selector-number { color: var(--one-number); }
+.mccommand-selector-string { color: var(--one-string); }
+.mccommand-selector-identifier { color: var(--one-ident); }
+.mccommand-selector-operator { color: var(--one-punc); }
 .mccommand-coordinate { color: var(--one-number); }
 .mccommand-number { color: var(--one-number); }
 .mccommand-string { color: var(--one-string); }
